@@ -97,7 +97,7 @@ export const Hero = () => (
           24/7 Emergency <span className="text-accent">Plumber</span> in Cardiff & South Wales
         </h1>
         <p className="mt-5 max-w-xl text-base text-primary-foreground/85 md:text-lg">
-          Fast local plumbing help for leaks, blocked drains, burst pipes, toilet issues, boiler problems and urgent repairs. We aim to respond within 30 to 60 minutes.
+          Fast local plumbing help for leaks, blocked drains, burst pipes, toilet issues, tap problems and urgent repairs. We aim to respond within 30 to 60 minutes.
         </p>
         <div className="mt-7">
           <Button asChild size="lg" className="bg-accent text-accent-foreground hover:bg-accent-glow shadow-accent animate-pulse-ring">

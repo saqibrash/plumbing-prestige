@@ -142,43 +142,6 @@ export const SERVICES: Service[] = [
     related: ["pipe-repairs", "emergency-plumbing", "bathroom-plumbing"],
   },
   {
-    slug: "boiler-repairs",
-    title: "Boiler Repairs & Boiler Issues",
-    short: "Help with boiler faults, no heating, no hot water and pressure problems.",
-    icon: "Flame",
-    intro:
-      "When your boiler stops working, we know it can't wait. We help with common boiler related plumbing issues such as leaks, pressure problems and pipework around the boiler. For gas related work, only qualified gas specialists should handle the issue.",
-    problems: [
-      "Boiler losing pressure",
-      "Leaks around the boiler or pipework",
-      "No hot water or no heating",
-      "Radiators not heating properly",
-      "Strange noises from the boiler",
-      "Frozen condensate pipe",
-    ],
-    why: [
-      "Experienced with boiler related plumbing issues",
-      "Honest advice — we tell you if a gas specialist is needed",
-      "Fast response across Cardiff and South Wales",
-      "Clear pricing and no hidden costs",
-      "Tidy, respectful service",
-    ],
-    arrival: [
-      "Assess the boiler symptoms and pipework",
-      "Identify whether it's plumbing related or gas related",
-      "Quote the work upfront",
-      "Carry out plumbing repairs or refer to a qualified specialist where needed",
-      "Test the system before leaving",
-    ],
-    faqs: [
-      { q: "Do you carry out gas work?", a: "Plumbing around the boiler can be handled by us. For gas related work, only a qualified gas specialist should handle the issue." },
-      { q: "Why does my boiler keep losing pressure?", a: "Common causes include a leak in the system, a faulty pressure relief valve or a problem with the expansion vessel." },
-      { q: "My radiators are cold at the bottom — what is wrong?", a: "This usually means sludge build up. A power flush or system clean is often the answer." },
-      { q: "Can you help with frozen condensate pipes?", a: "Yes — this is common in winter and we can safely thaw and restart the boiler." },
-    ],
-    related: ["pipe-repairs", "leak-detection", "emergency-plumbing"],
-  },
-  {
     slug: "bathroom-plumbing",
     title: "Bathroom Plumbing",
     short: "Showers, baths, sinks, toilets and taps — repairs, upgrades and installations.",
@@ -248,7 +211,7 @@ export const SERVICES: Service[] = [
       { q: "Do you replace old lead or copper pipes?", a: "Yes — we replace old or failing pipework with modern, reliable alternatives." },
       { q: "What about frozen pipes?", a: "We can safely thaw frozen pipes and check for any resulting damage." },
     ],
-    related: ["emergency-plumbing", "leak-detection", "boiler-repairs"],
+    related: ["emergency-plumbing", "leak-detection", "tap-repairs"],
   },
   {
     slug: "toilet-repairs",

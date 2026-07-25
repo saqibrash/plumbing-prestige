@@ -7,7 +7,7 @@ import TrustBadges from "@/components/TrustBadges";
 export default function Services() {
   return (
     <>
-      <Seo title="Plumbing Services in Cardiff & South Wales | Emergency Plumbing Ltd" description="Full range of plumbing services in Cardiff, Rhondda and South Wales. Emergency plumbing, drains, leaks, boilers, bathrooms, taps and appliance plumbing." path="/services" />
+      <Seo title="Plumbing Services in Cardiff & South Wales | Emergency Plumbing Ltd" description="Full range of plumbing services in Cardiff, Rhondda and South Wales. Emergency plumbing, drains, leaks, bathrooms, taps, toilets, pipes and appliance plumbing." path="/services" />
       <PageHero eyebrow="Services" title="Plumbing services in Cardiff, Rhondda & South Wales" subtitle="We cover emergency callouts, planned plumbing work, repairs and installations — one trusted team for the whole job." crumbs={[{label:"Home",to:"/"},{label:"Services"}]} />
       <section className="border-y border-border bg-secondary/40 py-6"><div className="container-tight"><TrustBadges /></div></section>
       <section className="py-16 md:py-20">
