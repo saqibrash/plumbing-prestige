@@ -31,7 +31,7 @@ const Index = () => (
   <>
     <Seo
       title="24/7 Emergency Plumber in Cardiff & South Wales | Emergency Plumbing Ltd"
-      description="Fast 24/7 emergency plumber in Cardiff, Rhondda and South Wales. Leaks, blocked drains, burst pipes, boilers and more. 30–60 min response. Call 07841 785060."
+      description="Fast 24/7 emergency plumber in Cardiff, Rhondda and South Wales. Leaks, blocked drains, burst pipes, toilets, taps and more. 30–60 min response. Call 07841 785060."
       path="/"
       jsonLd={{
         "@context": "https://schema.org",

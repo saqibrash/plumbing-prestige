@@ -10,7 +10,7 @@ const values = [
   { icon: BadgeCheck, title: "Honest pricing", body: "We agree the price before we start. No surprises, no hidden costs." },
   { icon: Users, title: "Friendly local team", body: "Polite, respectful and tidy — we treat your home with care." },
   { icon: MapPin, title: "Local knowledge", body: "Based in the Rhondda and serving Cardiff and South Wales every day." },
-  { icon: Wrench, title: "Wide expertise", body: "Emergencies, drains, leaks, boilers, bathrooms, taps and appliance plumbing." },
+  { icon: Wrench, title: "Wide expertise", body: "Emergencies, drains, leaks, bathrooms, taps, toilets, pipes and appliance plumbing." },
 ];
 
 export default function About() {
@@ -26,7 +26,7 @@ export default function About() {
             <div className="mt-5 space-y-4 text-foreground/80">
               <p>Emergency Plumbing Ltd is a local plumbing company built around one simple idea — when something goes wrong, you should get fast, honest, professional help.</p>
               <p>We help homes and businesses across Cardiff, Rhondda, Pontypridd, Caerphilly, Barry, Newport and nearby South Wales areas with everything from urgent plumbing emergencies to everyday repairs.</p>
-              <p>That includes burst pipes, blocked drains, leaks, toilets, taps, washing machine and dishwasher plumbing, bathrooms and boiler related issues.</p>
+              <p>That includes burst pipes, blocked drains, leaks, toilets, taps, washing machine and dishwasher plumbing, bathrooms and pipe repairs.</p>
               <p>We're a local team, locally based — so we know the area, we respond quickly and we care about the reputation we're building one happy customer at a time.</p>
             </div>
           </div>
