@@ -8,10 +8,10 @@ export const Footer = () => (
     <div className="container-tight grid gap-10 py-14 md:grid-cols-4">
       <div>
         <div className="flex items-center gap-3 font-display text-lg font-bold">
-          <img src={logoWhite} alt="Emergency Plumbing Ltd" width={48} height={48} className="h-11 w-11 object-contain" />
-          Emergency Plumbing Ltd
+          <img src={logoWhite} alt={SITE.name} width={48} height={48} className="h-11 w-11 object-contain" />
+          {SITE.name}
         </div>
-        <p className="mt-4 text-sm text-primary-foreground/75">Trusted 24/7 emergency plumbers serving Cardiff, Rhondda and South Wales. Fast response, fully insured, transparent pricing.</p>
+        <p className="mt-4 text-sm text-primary-foreground/75">24/7 emergency plumbers serving Cardiff, Rhondda and South Wales. Help with leaks, burst pipes, blocked drains, toilets, taps and pipe repairs.</p>
         <div className="mt-5 space-y-2 text-sm">
           <a href={SITE.phoneHref} className="flex items-center gap-2 hover:text-accent"><Phone className="h-4 w-4" /> {SITE.phoneDisplay}</a>
           <a href={`mailto:${SITE.email}`} className="flex items-center gap-2 hover:text-accent"><Mail className="h-4 w-4" /> {SITE.email}</a>
@@ -42,7 +42,7 @@ export const Footer = () => (
     </div>
     <div className="border-t border-primary-foreground/15">
       <div className="container-tight flex flex-col items-center justify-between gap-2 py-5 text-xs text-primary-foreground/60 md:flex-row">
-        <div>© 2026 Emergency Plumbing Ltd. All rights reserved.</div>
+        <div>© 2026 {SITE.name}. All rights reserved.</div>
         <div>Powered by The SR Innovations</div>
       </div>
     </div>

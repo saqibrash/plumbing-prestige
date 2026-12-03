@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { useNavigate } from "react-router-dom";
-import { Phone, ShieldCheck, Clock, Star } from "lucide-react";
+import { Phone, MapPin, Clock, Star } from "lucide-react";
 import { toast } from "sonner";
 import { z } from "zod";
 import { SITE, SERVICES } from "@/data/site";
@@ -54,7 +54,7 @@ const HeroForm = () => {
     <form onSubmit={onSubmit} className="relative rounded-2xl bg-background p-5 text-primary shadow-elevated md:p-6">
       <div className="mb-3">
         <div className="inline-flex items-center gap-2 rounded-full bg-accent/15 px-3 py-1 text-xs font-semibold uppercase tracking-wider text-accent">Get help now</div>
-        <h2 className="mt-2 font-display text-xl font-bold md:text-2xl">Request a plumber — we'll call you back fast</h2>
+        <h2 className="mt-2 font-display text-xl font-bold md:text-2xl">Request a plumber — send your details</h2>
       </div>
       <div className="grid gap-3">
         <div className="grid gap-1.5"><Label htmlFor="h-name">Your Name *</Label><Input id="h-name" name="name" required maxLength={80} placeholder="John Smith" /></div>
@@ -91,13 +91,13 @@ export const Hero = () => (
             <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-accent opacity-75" />
             <span className="relative inline-flex h-2 w-2 rounded-full bg-accent" />
           </span>
-          24/7 Emergency Plumbers — Online Now
+          24/7 Emergency Plumbing Callouts
         </div>
         <h1 className="mt-5 font-display text-4xl font-extrabold leading-tight md:text-5xl lg:text-6xl">
           24/7 Emergency <span className="text-accent">Plumber</span> in Cardiff & South Wales
         </h1>
         <p className="mt-5 max-w-xl text-base text-primary-foreground/85 md:text-lg">
-          Fast local plumbing help for leaks, blocked drains, burst pipes, toilet issues, tap problems and urgent repairs. We aim to respond within 30 to 60 minutes.
+          Local plumbing help for water leaks, blocked drains, burst pipes, toilet issues, tap problems and urgent repairs across Cardiff, Rhondda and South Wales.
         </p>
         <div className="mt-7">
           <Button asChild size="lg" className="bg-accent text-accent-foreground hover:bg-accent-glow shadow-accent animate-pulse-ring">
@@ -107,13 +107,13 @@ export const Hero = () => (
         <div className="mt-8 grid grid-cols-3 gap-3 text-sm md:max-w-md">
           <div className="rounded-xl border border-primary-foreground/15 bg-primary-foreground/5 p-3 text-center">
             <Clock className="mx-auto h-5 w-5 text-accent" />
-            <div className="mt-1 font-semibold">30–60 min</div>
-            <div className="text-xs text-primary-foreground/70">Response time</div>
+            <div className="mt-1 font-semibold">24/7</div>
+            <div className="text-xs text-primary-foreground/70">Emergency callouts</div>
           </div>
           <div className="rounded-xl border border-primary-foreground/15 bg-primary-foreground/5 p-3 text-center">
-            <ShieldCheck className="mx-auto h-5 w-5 text-accent" />
-            <div className="mt-1 font-semibold">Insured</div>
-            <div className="text-xs text-primary-foreground/70">Qualified team</div>
+            <MapPin className="mx-auto h-5 w-5 text-accent" />
+            <div className="mt-1 font-semibold">Local</div>
+            <div className="text-xs text-primary-foreground/70">South Wales team</div>
           </div>
           <div className="rounded-xl border border-primary-foreground/15 bg-primary-foreground/5 p-3 text-center">
             <Star className="mx-auto h-5 w-5 text-gold" />

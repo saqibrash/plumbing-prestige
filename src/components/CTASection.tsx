@@ -5,7 +5,7 @@ import { Button } from "@/components/ui/button";
 
 export const CTASection = ({
   title = "Plumbing emergency? Don't wait.",
-  subtitle = "Call now for fast response across Cardiff, Rhondda and South Wales. We aim to be with you within 30 to 60 minutes.",
+  subtitle = "Call our 24/7 emergency team for plumbing help across Cardiff, Rhondda and South Wales.",
 }: { title?: string; subtitle?: string }) => (
   <section className="bg-hero-gradient text-primary-foreground">
     <div className="container-tight flex flex-col items-center gap-6 py-14 text-center md:py-20">

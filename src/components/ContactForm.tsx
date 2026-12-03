@@ -98,7 +98,7 @@ export const ContactForm = ({ defaultService }: { defaultService?: string }) => 
       <Button type="submit" size="lg" disabled={loading} className="bg-accent text-accent-foreground hover:bg-accent-glow">
         {loading ? "Sending…" : "Request a Plumber"}
       </Button>
-      <p className="text-center text-xs text-muted-foreground">For genuine emergencies, please call us directly for the fastest response.</p>
+      <p className="text-center text-xs text-muted-foreground">For genuine emergencies, please call us directly.</p>
     </form>
   );
 };

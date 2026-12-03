@@ -1,11 +1,11 @@
-import { Clock, ShieldCheck, Star, Zap, BadgeCheck } from "lucide-react";
+import { Clock, Droplets, Star, Waves, Wrench } from "lucide-react";
 
 const items = [
   { icon: Clock, label: "24/7 Emergency Service" },
-  { icon: Zap, label: "30–60 Min Response" },
-  { icon: ShieldCheck, label: "Fully Insured" },
+  { icon: Droplets, label: "Leaks & Burst Pipes" },
+  { icon: Waves, label: "Blocked Drains & Toilets" },
   { icon: Star, label: "Google Reviewed" },
-  { icon: BadgeCheck, label: "No Hidden Costs" },
+  { icon: Wrench, label: "Tap & Pipe Repairs" },
 ];
 
 export const TrustBadges = ({ variant = "light" }: { variant?: "light" | "dark" }) => (

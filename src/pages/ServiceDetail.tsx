@@ -19,7 +19,7 @@ export default function ServiceDetail() {
   return (
     <>
       <Seo
-        title={`${service.title} in Cardiff & South Wales | Emergency Plumbing Ltd`}
+        title={`${service.title} in Cardiff & South Wales | ${SITE.name}`}
         description={service.short}
         path={`/services/${service.slug}`}
         jsonLd={[
@@ -45,11 +45,11 @@ export default function ServiceDetail() {
       <section className="py-14 md:py-20">
         <div className="container-tight grid gap-12 lg:grid-cols-[1.6fr,1fr]">
           <div>
-            <img src={SERVICE_IMAGES[service.slug]} alt={`${service.title} by Emergency Plumbing Ltd`} width={1024} height={768} className="mb-8 w-full rounded-2xl object-cover shadow-card" loading="lazy" />
+            <img src={SERVICE_IMAGES[service.slug]} alt={`${service.title} by ${SITE.name}`} width={1024} height={768} className="mb-8 w-full rounded-2xl object-cover shadow-card" loading="lazy" />
             <div className="rounded-2xl border border-accent/30 bg-accent/5 p-5 md:p-6">
               <div className="flex items-start gap-3">
                 <AlertTriangle className="mt-0.5 h-5 w-5 shrink-0 text-accent" />
-                <p className="text-sm text-foreground/80 md:text-base"><strong className="text-primary">Need help right now?</strong> Call our 24/7 team on <a href={SITE.phoneHref} className="font-semibold text-accent">{SITE.phoneDisplay}</a> — we aim to respond within 30 to 60 minutes.</p>
+                <p className="text-sm text-foreground/80 md:text-base"><strong className="text-primary">Need help right now?</strong> Call our 24/7 emergency team on <a href={SITE.phoneHref} className="font-semibold text-accent">{SITE.phoneDisplay}</a> to check current availability in your area.</p>
               </div>
             </div>
 
@@ -70,7 +70,7 @@ export default function ServiceDetail() {
             </div>
 
             <div className="mt-12">
-              <h2 className="font-display text-2xl font-bold text-primary">Why choose Emergency Plumbing Ltd</h2>
+              <h2 className="font-display text-2xl font-bold text-primary">Why choose {SITE.name}</h2>
               <ul className="mt-5 space-y-3">
                 {service.why.map((p) => (
                   <li key={p} className="flex items-start gap-2"><CheckCircle2 className="mt-0.5 h-5 w-5 shrink-0 text-accent" /><span>{p}</span></li>
@@ -92,7 +92,7 @@ export default function ServiceDetail() {
 
             <div className="mt-12 rounded-2xl bg-hero-gradient p-6 text-primary-foreground md:p-8">
               <h3 className="font-display text-2xl font-bold">Need {service.title.toLowerCase()} help today?</h3>
-              <p className="mt-2 text-primary-foreground/85">Call our 24/7 team for fast response across Cardiff, Rhondda and South Wales.</p>
+              <p className="mt-2 text-primary-foreground/85">Call our 24/7 emergency team for plumbing help across Cardiff, Rhondda and South Wales.</p>
               <div className="mt-5 flex flex-col gap-3 sm:flex-row">
                 <Button asChild size="lg" className="bg-accent text-accent-foreground hover:bg-accent-glow"><a href={SITE.phoneHref}><Phone className="mr-2 h-5 w-5" /> Call {SITE.phoneDisplay}</a></Button>
                 <Button asChild size="lg" variant="outline" className="border-primary-foreground/30 bg-transparent text-primary-foreground hover:bg-primary-foreground hover:text-primary"><Link to="/contact">Request a Plumber</Link></Button>

@@ -22,7 +22,7 @@ export const ReviewsSection = () => {
               {[...Array(5)].map((_, i) => <Star key={i} className="h-6 w-6 fill-gold" />)}
             </div>
             <div className="mt-3 text-sm font-semibold text-primary">{googleReviewCount}+ Google reviews</div>
-            <div className="mt-1 text-xs text-muted-foreground">Verified by Google — updated regularly</div>
+            <div className="mt-1 text-xs text-muted-foreground">Rating and review count from Google</div>
             <Button asChild size="lg" className="mt-6 w-full bg-accent text-accent-foreground hover:bg-accent-glow">
               <a href={googleReviewsUrl} target="_blank" rel="noopener noreferrer">
                 <ExternalLink className="mr-2 h-4 w-4" /> Read all reviews on Google
@@ -31,12 +31,12 @@ export const ReviewsSection = () => {
           </div>
 
           <div className="flex flex-col justify-center rounded-2xl bg-background p-8 shadow-card">
-            <h3 className="font-display text-xl font-bold text-primary">Why customers choose us</h3>
+            <h3 className="font-display text-xl font-bold text-primary">How we can help</h3>
             <ul className="mt-4 space-y-3 text-sm text-foreground/85">
-              <li className="flex items-start gap-2"><Star className="mt-0.5 h-4 w-4 shrink-0 fill-gold text-gold" /> Consistent 5-star service across South Wales</li>
-              <li className="flex items-start gap-2"><Star className="mt-0.5 h-4 w-4 shrink-0 fill-gold text-gold" /> Open 24 hours, fast response on emergencies</li>
-              <li className="flex items-start gap-2"><Star className="mt-0.5 h-4 w-4 shrink-0 fill-gold text-gold" /> Transparent pricing — no hidden call-out fees</li>
-              <li className="flex items-start gap-2"><Star className="mt-0.5 h-4 w-4 shrink-0 fill-gold text-gold" /> Fully insured, qualified plumbers</li>
+              <li className="flex items-start gap-2"><Star className="mt-0.5 h-4 w-4 shrink-0 fill-gold text-gold" /> 24/7 emergency callouts across South Wales</li>
+              <li className="flex items-start gap-2"><Star className="mt-0.5 h-4 w-4 shrink-0 fill-gold text-gold" /> Water leaks and burst pipes</li>
+              <li className="flex items-start gap-2"><Star className="mt-0.5 h-4 w-4 shrink-0 fill-gold text-gold" /> Blocked toilets and drains</li>
+              <li className="flex items-start gap-2"><Star className="mt-0.5 h-4 w-4 shrink-0 fill-gold text-gold" /> Tap, pipe and bathroom plumbing</li>
             </ul>
             <div className="mt-6 flex flex-col gap-2 sm:flex-row">
               <Button asChild className="bg-accent text-accent-foreground hover:bg-accent-glow">

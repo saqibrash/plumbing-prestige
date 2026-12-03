@@ -8,8 +8,8 @@ import { Button } from "@/components/ui/button";
 export default function Contact() {
   return (
     <>
-      <Seo title="Contact Emergency Plumbing Ltd | Cardiff & South Wales" description="Contact Emergency Plumbing Ltd for 24/7 emergency plumbing in Cardiff, Rhondda and South Wales. Call 07841 785060 or request a plumber online." path="/contact" />
-      <PageHero eyebrow="Contact" title="Get in touch — we're here 24/7" subtitle="Call us for an emergency, or send a request and we'll get back to you fast." crumbs={[{label:"Home",to:"/"},{label:"Contact"}]} />
+      <Seo title="Contact Flush Away Plumbing Ltd | Cardiff & South Wales" description="Contact Flush Away Plumbing Ltd for 24/7 emergency plumbing callouts in Cardiff, Rhondda and South Wales. Call 07841 785060 or request a plumber online." path="/contact" />
+      <PageHero eyebrow="Contact" title="Get in touch — emergency callouts 24/7" subtitle="Call us for an emergency, or send a request and our team will contact you." crumbs={[{label:"Home",to:"/"},{label:"Contact"}]} />
 
       <section className="py-16 md:py-24">
         <div className="container-tight grid gap-10 lg:grid-cols-[1fr,1.2fr]">
@@ -32,7 +32,7 @@ export default function Contact() {
               <div className="flex items-center gap-3 text-accent"><MapPin className="h-5 w-5" /><span className="text-xs font-semibold uppercase tracking-wider">Address</span></div>
               <div className="mt-2 font-medium text-primary">{SITE.address}</div>
               <div className="mt-4 aspect-video w-full overflow-hidden rounded-xl border border-border bg-secondary">
-                <iframe title="Emergency Plumbing Ltd location" src="https://www.google.com/maps?q=26+Ynyscynon+Road+Rhondda+CF40+2LN&output=embed" width="100%" height="100%" loading="lazy" style={{ border: 0 }} />
+                <iframe title="Flush Away Plumbing Ltd location" src="https://www.google.com/maps?q=26+Ynyscynon+Road+Rhondda+CF40+2LN&output=embed" width="100%" height="100%" loading="lazy" style={{ border: 0 }} />
               </div>
             </div>
             <div className="rounded-2xl border border-border bg-background p-6 shadow-card">
@@ -46,7 +46,7 @@ export default function Contact() {
 
           <div>
             <h2 className="font-display text-2xl font-bold text-primary">Request a plumber</h2>
-            <p className="mt-2 text-muted-foreground">Tell us what's going on and we'll call you straight back. For genuine emergencies, please call us directly.</p>
+            <p className="mt-2 text-muted-foreground">Tell us what's going on and our team will contact you about your request. For genuine emergencies, please call us directly.</p>
             <div className="mt-5"><ContactForm /></div>
           </div>
         </div>

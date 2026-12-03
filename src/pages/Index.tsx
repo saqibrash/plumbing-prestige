@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { AlertTriangle, Phone, Clock, ShieldCheck, BadgeCheck, Users, MapPin, Star } from "lucide-react";
+import { AlertTriangle, Phone, Clock, Wrench, BadgeCheck, Users, MapPin, Star } from "lucide-react";
 import Hero from "@/components/Hero";
 import ServiceGrid from "@/components/ServiceGrid";
 import ReviewsSection from "@/components/ReviewsSection";
@@ -11,18 +11,18 @@ import { Button } from "@/components/ui/button";
 import { SITE } from "@/data/site";
 
 const whyPoints = [
-  { icon: Clock, title: "Available 24/7", body: "Day or night, weekends and bank holidays — we're always on call." },
-  { icon: Phone, title: "30–60 min response", body: "Fast emergency arrival across Cardiff, Rhondda and nearby areas." },
-  { icon: BadgeCheck, title: "Clear pricing", body: "We agree pricing with you before any work starts. No hidden costs." },
-  { icon: ShieldCheck, title: "Fully insured", body: "Qualified, experienced engineers you can trust in your home." },
-  { icon: Users, title: "Clean and respectful", body: "Tidy, professional service — we treat your home like our own." },
-  { icon: MapPin, title: "Local plumbers", body: "Locally based and familiar with the South Wales area." },
+  { icon: Clock, title: "Available 24/7", body: "Emergency callouts day or night, including weekends and bank holidays." },
+  { icon: Phone, title: "Local emergency help", body: "Emergency plumbing across Cardiff, Rhondda and nearby areas." },
+  { icon: BadgeCheck, title: "Discuss your job", body: "Tell us what is happening and where you are so we can assess your request." },
+  { icon: Wrench, title: "Plumbing repairs", body: "Help with leaks, burst pipes, blocked toilets, taps and drains." },
+  { icon: Users, title: "Emergency and planned work", body: "Support for urgent problems and planned plumbing repairs or installations." },
+  { icon: MapPin, title: "Local plumbers", body: "Locally based and serving Cardiff, Rhondda and South Wales." },
 ];
 
 const steps = [
   { n: "1", title: "Call or send a request", body: "Reach us by phone or our quick contact form." },
   { n: "2", title: "We confirm the issue", body: "We check your location and the urgency of the problem." },
-  { n: "3", title: "A plumber is dispatched", body: "Our nearest available engineer heads to you fast." },
+  { n: "3", title: "We confirm availability", body: "We let you know when a plumber can attend." },
   { n: "4", title: "We diagnose and explain", body: "On arrival we identify the fault and confirm the cost." },
   { n: "5", title: "We fix it safely", body: "Work is completed cleanly, tested and explained." },
 ];
@@ -30,8 +30,8 @@ const steps = [
 const Index = () => (
   <>
     <Seo
-      title="24/7 Emergency Plumber in Cardiff & South Wales | Emergency Plumbing Ltd"
-      description="Fast 24/7 emergency plumber in Cardiff, Rhondda and South Wales. Leaks, blocked drains, burst pipes, toilets, taps and more. 30–60 min response. Call 07841 785060."
+      title="24/7 Emergency Plumber in Cardiff & South Wales | Flush Away Plumbing Ltd"
+      description="24/7 emergency plumber in Cardiff, Rhondda and South Wales. Water leaks, burst pipes, blocked drains, toilets, taps and pipe repairs. Call 07841 785060."
       path="/"
       jsonLd={{
         "@context": "https://schema.org",
@@ -69,7 +69,7 @@ const Index = () => (
     <section className="bg-primary py-16 text-primary-foreground md:py-24">
       <div className="container-tight">
         <div className="mx-auto max-w-2xl text-center">
-          <h2 className="font-display text-3xl font-bold md:text-4xl">Why choose Emergency Plumbing Ltd</h2>
+          <h2 className="font-display text-3xl font-bold md:text-4xl">Why choose {SITE.name}</h2>
           <p className="mt-3 text-primary-foreground/80">A trusted local team built around speed, honesty and quality workmanship.</p>
         </div>
         <div className="mt-12 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
@@ -110,10 +110,10 @@ const Index = () => (
           <div className="inline-flex items-center rounded-full bg-accent/10 px-3 py-1 text-xs font-semibold uppercase tracking-wider text-accent">Request a plumber</div>
           <h2 className="mt-3 font-display text-3xl font-bold text-primary md:text-4xl">Tell us what's wrong — we'll call you straight back</h2>
           <p className="mt-3 text-muted-foreground">
-            Send a quick request and our team will respond as fast as possible. For genuine emergencies, please call us directly on <a href={SITE.phoneHref} className="font-semibold text-accent">{SITE.phoneDisplay}</a>.
+            Send a quick request and our team will contact you about your plumbing issue. For genuine emergencies, please call us directly on <a href={SITE.phoneHref} className="font-semibold text-accent">{SITE.phoneDisplay}</a>.
           </p>
           <div className="mt-6 space-y-3">
-            {["Same day response where possible","Trusted local plumbers","No hidden costs","Friendly, professional team"].map((x) => (
+            {["Emergency callouts available 24/7","Trusted local plumbers","Emergency and planned plumbing work","Leaks, drains, toilets, taps and pipes"].map((x) => (
               <div key={x} className="flex items-center gap-3 text-sm"><Star className="h-4 w-4 fill-gold text-gold" /> {x}</div>
             ))}
           </div>
