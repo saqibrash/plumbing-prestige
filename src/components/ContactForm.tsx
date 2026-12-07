@@ -2,6 +2,7 @@ import { useState } from "react";
 import { useNavigate } from "react-router-dom";
 import { z } from "zod";
 import { toast } from "sonner";
+import { supabase } from "@/integrations/supabase/client";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
@@ -35,23 +36,22 @@ export const ContactForm = ({ defaultService }: { defaultService?: string }) => 
     setLoading(true);
     try {
       const serviceTitle = SERVICES.find((s) => s.slug === service)?.title || service;
-      const res = await fetch(SITE.formEndpoint, {
-        method: "POST",
-        headers: { "Content-Type": "application/json", Accept: "application/json" },
-        body: JSON.stringify({
-          _subject: `New plumbing lead — ${serviceTitle} (${data.urgency})`,
-          _template: "table",
-          _captcha: "false",
+      const { error } = await supabase.functions.invoke("submit-lead", {
+        body: {
+
+
+
           name: data.name,
           phone: data.phone,
-          email: data.email || "(not provided)",
+          email: data.email || "",
           location: data.location,
           service: serviceTitle,
           urgency: data.urgency,
-          message: data.message || "(none)",
-        }),
+          message: data.message || "",
+          source: "Contact form",
+                },
       });
-      if (!res.ok) throw new Error("send failed");
+      if (error) throw error;
       nav("/thank-you");
     } catch {
       toast.error("Could not send. Please call us on " + SITE.phoneDisplay);
