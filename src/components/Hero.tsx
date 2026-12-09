@@ -2,7 +2,7 @@ import { useState } from "react";
 import { useNavigate } from "react-router-dom";
 import { Phone, MapPin, Clock, Star } from "lucide-react";
 import { toast } from "sonner";
-import { supabase } from "@/integrations/supabase/client";
+import { submitLead } from "@/lib/formspree";
 import { z } from "zod";
 import { SITE, SERVICES } from "@/data/site";
 import { Button } from "@/components/ui/button";
@@ -31,19 +31,13 @@ const HeroForm = () => {
     setLoading(true);
     try {
       const serviceTitle = SERVICES.find((s) => s.slug === data.service)?.title || data.service;
-      const { error } = await supabase.functions.invoke("submit-lead", {
-        body: {
-
-
-
+      await submitLead({
           name: data.name,
           phone: data.phone,
           location: data.location,
           service: serviceTitle,
           source: "Homepage hero",
-                },
-      });
-      if (error) throw error;
+        });
       nav("/thank-you");
     } catch {
       toast.error("Could not send. Please call " + SITE.phoneDisplay);

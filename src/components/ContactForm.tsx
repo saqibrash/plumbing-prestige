@@ -2,7 +2,7 @@ import { useState } from "react";
 import { useNavigate } from "react-router-dom";
 import { z } from "zod";
 import { toast } from "sonner";
-import { supabase } from "@/integrations/supabase/client";
+import { submitLead } from "@/lib/formspree";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
@@ -36,11 +36,7 @@ export const ContactForm = ({ defaultService }: { defaultService?: string }) => 
     setLoading(true);
     try {
       const serviceTitle = SERVICES.find((s) => s.slug === service)?.title || service;
-      const { error } = await supabase.functions.invoke("submit-lead", {
-        body: {
-
-
-
+      await submitLead({
           name: data.name,
           phone: data.phone,
           email: data.email || "",
@@ -49,9 +45,7 @@ export const ContactForm = ({ defaultService }: { defaultService?: string }) => 
           urgency: data.urgency,
           message: data.message || "",
           source: "Contact form",
-                },
-      });
-      if (error) throw error;
+        });
       nav("/thank-you");
     } catch {
       toast.error("Could not send. Please call us on " + SITE.phoneDisplay);
