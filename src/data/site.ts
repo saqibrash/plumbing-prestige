@@ -7,7 +7,6 @@ export const SITE = {
   address: "26 Ynyscynon Road, Rhondda, United Kingdom, CF40 2LN",
   email: "nikos_91@live.com",
   leadEmail: "nikos_91@live.com",
-  formEndpoint: "https://formsubmit.co/ajax/nikos_91@live.com",
   googleRating: 5.0,
   googleReviewCount: 70,
   googleBusinessName: "Flush Away Plumbing Ltd",
